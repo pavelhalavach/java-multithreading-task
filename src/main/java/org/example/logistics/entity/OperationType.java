@@ -1,4 +1,4 @@
-package com.logistics.entity;
+package org.example.logistics.entity;
 
 public enum OperationType {
     LOAD,

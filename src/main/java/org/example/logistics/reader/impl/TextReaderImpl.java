@@ -1,6 +1,6 @@
-package com.logistics.reader.impl;
+package org.example.logistics.reader.impl;
 
-import com.logistics.reader.TextReader;
+import org.example.logistics.reader.TextReader;
 
 import java.io.BufferedReader;
 import java.io.IOException;

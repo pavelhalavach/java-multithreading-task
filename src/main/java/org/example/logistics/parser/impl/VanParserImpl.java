@@ -1,9 +1,9 @@
-package com.logistics.parser.impl;
+package org.example.logistics.parser.impl;
 
-import com.logistics.entity.CargoType;
-import com.logistics.entity.OperationType;
-import com.logistics.entity.Van;
-import com.logistics.parser.VanParser;
+import org.example.logistics.entity.CargoType;
+import org.example.logistics.entity.OperationType;
+import org.example.logistics.entity.Van;
+import org.example.logistics.parser.VanParser;
 
 import java.util.ArrayList;
 import java.util.List;

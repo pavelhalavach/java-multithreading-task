@@ -1,4 +1,4 @@
-package com.logistics.reader;
+package org.example.logistics.reader;
 
 import java.io.IOException;
 import java.util.List;

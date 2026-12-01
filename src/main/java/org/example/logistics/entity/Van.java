@@ -1,7 +1,7 @@
-package com.logistics.entity;
+package org.example.logistics.entity;
 
-import com.logistics.state.ArrivingState;
-import com.logistics.state.VanState;
+import org.example.logistics.state.ArrivingState;
+import org.example.logistics.state.VanState;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 

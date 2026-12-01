@@ -1,11 +1,11 @@
-package com.logistics;
+package org.example.logistics;
 
-import com.logistics.base.LogisticsBase;
-import com.logistics.entity.Van;
-import com.logistics.parser.VanParser;
-import com.logistics.parser.impl.VanParserImpl;
-import com.logistics.reader.TextReader;
-import com.logistics.reader.impl.TextReaderImpl;
+import org.example.logistics.base.LogisticsBase;
+import org.example.logistics.entity.Van;
+import org.example.logistics.parser.VanParser;
+import org.example.logistics.parser.impl.VanParserImpl;
+import org.example.logistics.reader.TextReader;
+import org.example.logistics.reader.impl.TextReaderImpl;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 

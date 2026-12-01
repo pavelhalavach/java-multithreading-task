@@ -1,6 +1,6 @@
-package com.logistics.parser;
+package org.example.logistics.parser;
 
-import com.logistics.entity.Van;
+import org.example.logistics.entity.Van;
 
 import java.util.List;
 

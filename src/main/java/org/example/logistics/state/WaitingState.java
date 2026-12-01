@@ -1,7 +1,7 @@
-package com.logistics.state;
+package org.example.logistics.state;
 
-import com.logistics.base.LogisticsBase;
-import com.logistics.entity.Van;
+import org.example.logistics.base.LogisticsBase;
+import org.example.logistics.entity.Van;
 
 public class WaitingState implements VanState {
 

@@ -1,6 +1,6 @@
-package com.logistics.state;
+package org.example.logistics.state;
 
-import com.logistics.entity.Van;
+import org.example.logistics.entity.Van;
 
 public interface VanState {
 
